@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GrpcBroker/GrpcBroker.csproj" />
+  <Project Path="GrpcPublisher/GrpcPublisher.csproj" />
+  <Project Path="GrpcSubscriber/GrpcSubscriber.csproj" />
+</Solution>

@@ -1,0 +1,12 @@
+[
+  {
+    "token": "teacher-dev-token",
+    "publisher": "teacher",
+    "topics": ["grades", "news"]
+  },
+  {
+    "token": "ana-dev-token",
+    "publisher": "Ana",
+    "topics": ["news"]
+  }
+]
